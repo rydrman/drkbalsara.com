@@ -59,8 +59,8 @@ disableKinds = ["taxonomy", "term"]
   brand = "Dr. Balsara"
   tagline = "Compassionate at-home pet euthanasia in Vancouver and the Lower Mainland"
   # Contact
-  phone = "+14165650477"
-  phoneDisplay = "+1 416-565-0477"
+  phone = "+16049015072"
+  phoneDisplay = "+1 604-901-5072"
   email = "drkbalsara@gmail.com"
   hours = "By appointment, 7 days a week"
   # Geo (Vancouver, BC, Canada)
