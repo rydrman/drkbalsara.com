@@ -69,3 +69,10 @@
 {{/* Compiled, fingerprinted CSS (Hugo Pipes) */}}
 {{- $css := resources.Get "scss/main.scss" | css.Sass (dict "outputStyle" "compressed" "targetPath" "css/main.css") | resources.Fingerprint "sha256" -}}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" crossorigin="anonymous">
+{{/* Google Tag Manager */}}
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NJKQJBZR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
