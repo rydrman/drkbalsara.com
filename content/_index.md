@@ -22,9 +22,9 @@ sitemap:
 
 Saying goodbye to a beloved pet is one of the hardest things you may ever do. Dr. Balsara comes to your home so your dog or cat can rest in their favourite spot — on their own bed, in the sun, in your lap — without the stress of a clinic visit.
 
-Visits are unhurried. There is time for questions, for goodbyes, and for the people who need to be there. See [what a visit includes](/services/), or [meet Dr. Balsara](/about/).
+Visits are unhurried. There is time for questions, for goodbyes, and for the people who need to be there. See [what an in-home euthanasia visit includes](/services/), or [meet Dr. Balsara](/about/).
 
-## What an in-home visit looks like
+## What an in-home euthanasia visit looks like
 
 - A short conversation about how your pet has been doing
 - A gentle sedative so your pet drifts into a deep, comfortable sleep

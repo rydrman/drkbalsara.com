@@ -15,6 +15,8 @@ sitemap:
 ---
 
 
+Dr. Balsara’s practice is limited to end-of-life care: quality-of-life consultations, in-home euthanasia, and aftercare coordination. Routine examinations, vaccinations, diagnostics, and general medical house calls are not provided.
+
 ## In-Home Euthanasia
 
 A peaceful, unhurried visit in the comfort of your home. The visit typically lasts 60 minutes and is paced to your family, not to a clock.

@@ -1,6 +1,6 @@
 ---
 title: "About Dr. Balsara"
-metaTitle: "About Dr. Balsara — Mobile Veterinarian, Vancouver BC"
+metaTitle: "About Dr. Balsara — In-Home Pet Euthanasia Veterinarian, Vancouver BC"
 description: "Meet Dr. Balsara — a Vancouver veterinarian who focuses on calm, in-home end-of-life care for dogs and cats across the Lower Mainland."
 keywords:
   - Vancouver mobile vet
@@ -19,7 +19,7 @@ build:
 
 ## Background
 
-Dr. Balsara is a fully licensed veterinarian practising now in British Columbia. She brings decades of experience from over 35 years of running a full service mobile veterinary clinic in Ontario. With the onset of the covid pandemic in 2020, she transitioned to focus exclusively on in-home end-of-life care in Toronto. After moving to Vancouver, she has recently set up a similar practice here in the lower mainland to bring her years of expertise in caring for pets and their families where the importance of a compassionate, caring and unhurried gentle goodbye is paramount and what every family deserves.
+Dr. Balsara is a fully licensed veterinarian practising in British Columbia. Before dedicating her practice exclusively to end-of-life care, she operated a full-service mobile veterinary clinic in Ontario for over 35 years. Since 2020, her work has focused solely on in-home pet euthanasia and end-of-life support. Her Vancouver practice provides these same specialized services throughout the Lower Mainland, bringing years of expertise to pets and their families when a compassionate, caring, and unhurried gentle goodbye matters most.
 
 ## Approach
 
