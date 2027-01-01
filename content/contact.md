@@ -1,6 +1,6 @@
 ---
 title: "Contact Dr. Balsara"
-metaTitle: "Contact Dr. Balsara — Book an In-Home Visit | Vancouver & Lower Mainland"
+metaTitle: "Contact Dr. Balsara — Book In-Home Pet Euthanasia | Vancouver & Lower Mainland"
 description: "Reach Dr. Balsara to book an in-home pet euthanasia visit in Vancouver, Burnaby, Richmond, or anywhere in the Lower Mainland."
 keywords:
   - book in-home pet euthanasia Vancouver
