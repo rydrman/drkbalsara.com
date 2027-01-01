@@ -1,6 +1,6 @@
 ---
 title: "About Dr. Balsara"
-metaTitle: "About Dr. Balsara — Mobile Veterinarian, Vancouver BC"
+metaTitle: "About Dr. Balsara — In-Home Pet Euthanasia Veterinarian, Vancouver BC"
 description: "Meet Dr. Balsara — a Vancouver veterinarian who focuses on calm, in-home end-of-life care for dogs and cats across the Lower Mainland."
 keywords:
   - Vancouver mobile vet
