@@ -28,7 +28,7 @@ For non-urgent questions or to start the conversation in writing:
 
 ## Hours
 
-{{< param "hours" >}}. For after-hours emergencies, please leave a message — I check messages frequently and will return your call as quickly as I can.
+{{< param "hours" >}}. For urgent end-of-life needs outside these hours, please leave a message — I check messages frequently and will return your call as quickly as I can.
 
 ## Service area
 
